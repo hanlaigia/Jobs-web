@@ -1,0 +1,148 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "React Frontend Developer",
+      "type": "Part-Time",
+      "location": "Hà Nội",
+      "salary": "$1,800 - $2,500",
+      "company": "TechNova",
+      "companyDescription": "A modern product company building SaaS for SMEs.",
+      "contactEmail": "hr@technova.io",
+      "contactPhone": "0123-456-789",
+      "description": "Build responsive UI with React, Tailwind, and Vite. Collaborate with backend team. Write clean, testable code. Optimize performance and Lighthouse score."
+    },
+    {
+      "id": 2,
+      "title": "React + Node Fullstack",
+      "type": "Hybrid",
+      "location": "TP. Hồ Chí Minh",
+      "salary": "$2,000 - $3,000",
+      "company": "Bright Labs",
+      "companyDescription": "Digital agency specialized in e-commerce solutions.",
+      "contactEmail": "jobs@brightlabs.com",
+      "contactPhone": "0987-654-321",
+      "description": "Develop fullstack features using React and Node. Integrate REST APIs. Use React Router, React Query is a plus. Write unit tests."
+    },
+    {
+      "id": 3,
+      "title": "Junior React Developer",
+      "type": "Intern",
+      "location": "Đà Nẵng",
+      "salary": "$400 - $700",
+      "company": "SeaSoft",
+      "companyDescription": "Startup building travel tools for SEA region.",
+      "contactEmail": "hello@seasoft.io",
+      "contactPhone": "0909-111-222",
+      "description": "Assist senior devs with component development. Learn best practices. Work with Tailwind and component-driven development."
+    },
+    {
+      "id": 4,
+      "title": "React Native Engineer",
+      "type": "Full-Time",
+      "location": "Hà Nội",
+      "salary": "$1,500 - $2,200",
+      "company": "AppCore",
+      "companyDescription": "Mobile-first company focusing on fintech apps.",
+      "contactEmail": "careers@appcore.vn",
+      "contactPhone": "0988-777-123",
+      "description": "Build cross-platform apps with React Native. Optimize app performance. Work closely with design team to implement UI/UX."
+    },
+    {
+      "id": 5,
+      "title": "Frontend Engineer (React + Next.js)",
+      "type": "Remote",
+      "location": "Anywhere",
+      "salary": "$2,200 - $3,200",
+      "company": "CloudNest",
+      "companyDescription": "Remote-first SaaS company serving global customers.",
+      "contactEmail": "remote@cloudnest.com",
+      "contactPhone": "0777-222-444",
+      "description": "Build SSR apps with Next.js. Implement SEO best practices. Work on design systems and reusable components."
+    },
+    {
+      "id": 6,
+      "title": "UI Developer (React + Tailwind)",
+      "type": "Contract",
+      "location": "Hồ Chí Minh",
+      "salary": "$1,200 - $1,800",
+      "company": "PixelWorks",
+      "companyDescription": "Creative studio focused on frontend design.",
+      "contactEmail": "jobs@pixelworks.vn",
+      "contactPhone": "0901-555-666",
+      "description": "Convert Figma designs into reusable React components. Ensure cross-browser compatibility. Collaborate with designers."
+    },
+    {
+      "id": 7,
+      "title": "React + GraphQL Developer",
+      "type": "Full-Time",
+      "location": "Hà Nội",
+      "salary": "$1,800 - $2,800",
+      "company": "DataFlow",
+      "companyDescription": "B2B analytics company offering real-time dashboards.",
+      "contactEmail": "hr@dataflow.io",
+      "contactPhone": "0977-222-999",
+      "description": "Build React apps consuming GraphQL APIs. Work with Apollo Client. Implement real-time updates."
+    },
+    {
+      "id": 8,
+      "title": "React Frontend Intern",
+      "type": "Intern",
+      "location": "TP. Hồ Chí Minh",
+      "salary": "$300 - $500",
+      "company": "EduNext",
+      "companyDescription": "Edtech startup building learning platforms.",
+      "contactEmail": "interns@edunext.vn",
+      "contactPhone": "0934-888-111",
+      "description": "Assist in building components. Learn Git workflow. Gain hands-on experience with React and Tailwind."
+    },
+    {
+      "id": 9,
+      "title": "React + Redux Developer",
+      "type": "Full-Time",
+      "location": "Đà Nẵng",
+      "salary": "$1,600 - $2,400",
+      "company": "GameOn",
+      "companyDescription": "Game analytics and live event tracking platform.",
+      "contactEmail": "jobs@gameon.com",
+      "contactPhone": "0903-222-333",
+      "description": "Develop dashboards with React and Redux Toolkit. Optimize rendering performance. Collaborate with backend APIs."
+    },
+    {
+      "id": 10,
+      "title": "React Engineer (E-commerce)",
+      "type": "Hybrid",
+      "location": "Hà Nội",
+      "salary": "$1,800 - $2,700",
+      "company": "ShopLink",
+      "companyDescription": "Fast-growing e-commerce marketplace.",
+      "contactEmail": "careers@shoplink.vn",
+      "contactPhone": "0966-444-555",
+      "description": "Work on checkout and cart flows. Build scalable UI. Optimize Core Web Vitals for SEO."
+    },
+    {
+      "id": 11,
+      "title": "React DevOps Engineer",
+      "type": "Full-Time",
+      "location": "TP. Hồ Chí Minh",
+      "salary": "$2,000 - $3,000",
+      "company": "Opsify",
+      "companyDescription": "DevOps-first consultancy for SaaS companies.",
+      "contactEmail": "apply@opsify.io",
+      "contactPhone": "0912-123-321",
+      "description": "Work on CI/CD pipelines for React apps. Optimize Docker builds. Ensure smooth deployments on cloud platforms."
+    },
+    {
+      "id": 12,
+      "title": "React + D3.js Developer",
+      "type": "Part-Time",
+      "location": "Remote",
+      "salary": "$2,500 - $3,500",
+      "company": "Vizly",
+      "companyDescription": "Data visualization startup making custom dashboards.",
+      "contactEmail": "hiring@vizly.com",
+      "contactPhone": "0999-888-777",
+      "description": "Build interactive charts with D3.js and React. Work with large datasets. Optimize rendering performance."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "React Frontend Developer",
+      "type": "Full-Time",
+      "location": "Hà Nội",
+      "salary": "$1,800 - $2,500",
+      "company": "TechNova",
+      "companyDescription": "A modern product company building SaaS for SMEs.",
+      "contactEmail": "hr@technova.io",
+      "contactPhone": "0123-456-789",
+      "description": "Build responsive UI with React, Tailwind, and Vite. Collaborate with backend. Optimize performance."
+    },
+    {
+      "id": 2,
+      "title": "React + Node Fullstack",
+      "type": "Hybrid",
+      "location": "TP. Hồ Chí Minh",
+      "salary": "$2,000 - $3,000",
+      "company": "Bright Labs",
+      "companyDescription": "Digital agency specialized in e-commerce.",
+      "contactEmail": "jobs@brightlabs.com",
+      "contactPhone": "0987-654-321",
+      "description": "Develop fullstack features with React and Node. CI/CD. Unit tests. Work with REST APIs."
+    }
+  ]
+}

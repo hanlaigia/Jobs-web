@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* container shortcut (tuỳ chọn) */
+/* .container-app { @apply max-w-5xl mx-auto px-6; } */
